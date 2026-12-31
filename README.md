@@ -6,17 +6,23 @@ I build websites and booking tools for businesses in Morocco. Based near the dun
 
 ## Selected work
 
-### [BafanaTours](https://github.com/AlixFanaDev/Bafanatours) · Booking platform
+### [BafanaTours](https://bafanatours.vercel.app/) · Booking platform
 
 Travelers can explore small-group trips and request a booking. The API checks the number of seats left before accepting a reservation.
 
-`Next.js` `TypeScript` `FastAPI` `PostgreSQL` &nbsp; [Explore the code →](https://github.com/AlixFanaDev/Bafanatours)
+`Next.js` `TypeScript` `FastAPI` `PostgreSQL` &nbsp; [Live demo ↗](https://bafanatours.vercel.app/) · [Source code](https://github.com/AlixFanaDev/Bafanatours)
 
 ### [Musti Targui Morocco Tours](https://www.mustitarguimoroccotours.com/) · Multilingual tour website
 
 Visitors can browse tours by departure city and compare itineraries in English, Spanish or Italian. I built the site with plain HTML, CSS and JavaScript.
 
 [Live website ↗](https://www.mustitarguimoroccotours.com/) · [Source code](https://github.com/AlixFanaDev/mustitarguimoroccotours)
+
+### [Aventura con esencia](https://github.com/AlixFanaDev/Aventura-con-esencia) · Internship project
+
+A travel website in Spanish where visitors can browse experiences and send a booking request. The team manages bookings, messages and newsletter subscribers from an admin panel.
+
+`Laravel` `Inertia` `React` `Filament` &nbsp; [Source code](https://github.com/AlixFanaDev/Aventura-con-esencia)
 
 ### [ALIXFANA](https://alixfanana-dev-portfolio.vercel.app/#projects) · Personal portfolio
 
